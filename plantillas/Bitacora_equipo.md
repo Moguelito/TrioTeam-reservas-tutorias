@@ -1,13 +1,13 @@
 # Bitácora del equipo
 
-Proyecto elegido:
-Integrantes y letras A B C:
-Acuerdos de comunicación y revisión:
+Proyecto elegido: C - Citas de tutoría (tutorías)
+Integrantes y letras A B C: A = Christopher Miguel Ramirez, B = Yaniel Torres, C = Eliel Pacheco Gonzalez
+Acuerdos de comunicación y revisión: Grupo de WhatsApp y Discord. Christopher revisa a Yaniel, Yaniel revisa a Eliel y Eliel revisa a Christopher.
 
 | Tarea | Responsable | Revisor | Esfuerzo previsto | Evidencia o archivo | Estado |
 |---|---|---|---|---|---|
-| T1 | | | 3 | | |
-| T2 | | | 3 | | |
+| T1 | Christopher R. | Yaniel T. | 3 | Flujo, reglas y boceto de 3 secciones. | Terminado |
+| T2 | Yaniel T. | Christopher R. | 3 | codigo/sql/tutorias.sql (tres tablas, semillas y cuarto tutor). | Terminado |
 | T3 | | | 3 | | |
 | T4 | | | 3 | | |
 | T5 | | | 3 | | |
