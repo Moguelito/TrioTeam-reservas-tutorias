@@ -8,7 +8,7 @@ Acuerdos de comunicación y revisión: Grupo de WhatsApp y Discord. Christopher 
 |---|---|---|---|---|---|
 | T1 | Christopher R. | Yaniel T. | 3 | Flujo, reglas y boceto de 3 secciones. | Terminado |
 | T2 | Yaniel T. | Christopher R. | 3 | codigo/sql/tutorias.sql (tres tablas, semillas y cuarto tutor). | Terminado |
-| T3 | | | 3 | | |
+| T3 | Christopher R. | Yaniel T. | 3 | codigo/.env.example (PROYECTO=tutorias, DB_NAME=fullstack_tutorias); PR #2 en el repo del equipo; captura de /api/recursos con el catálogo de tutores; pytest: 23 passed | Aprobado |
 | T4 | | | 3 | | |
 | T5 | | | 3 | | |
 | T6 | | | 3 | | |
