@@ -121,3 +121,11 @@ def test_claves_foraneas_y_tres_tablas(client):
         with pytest.raises(IntegrityError):
             db.session.commit()
         db.session.rollback()
+
+def test_disponibilidad_entradas_invalidas(client):
+    # fecha fuera del límite de 30 días
+    assert client.get("/api/disponibilidad?fecha=2030-05-02&recurso_id=1").status_code == 400
+    # recurso_id inválido
+    assert client.get("/api/disponibilidad?fecha=2030-04-02&recurso_id=0").status_code == 400
+    # falta recurso_id
+    assert client.get("/api/disponibilidad?fecha=2030-04-02").status_code == 400
