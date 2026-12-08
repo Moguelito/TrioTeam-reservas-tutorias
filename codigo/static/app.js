@@ -62,7 +62,10 @@ async function horarios() {
 async function listar() {
   const turno = ++consultaLista;
   const params = new URLSearchParams({fecha: $("fecha").value});
-  const [reservas, resumen] = await Promise.all([api(`/api/reservas?${params}`), api(`/api/resumen?${params}`)]);
+  const paramsLista = new URLSearchParams(params);
+  const filtro = $("filtro-recurso");
+  if (filtro && filtro.value) paramsLista.set("recurso_id", filtro.value);
+  const [reservas, resumen] = await Promise.all([api(`/api/reservas?${paramsLista}`), api(`/api/resumen?${params}`)]);
   if (turno !== consultaLista) return;
   $("resumen").textContent = `${resumen.fecha}: ${resumen.total} reservas de ${resumen.capacidad} bloques diarios (${resumen.porcentaje} %).`;
   $("por-recurso").replaceChildren();
@@ -140,6 +143,8 @@ $("actualizar").addEventListener("click", () => listar().catch((e) => informar(e
 async function iniciar() {
   const recursos = await api("/api/recursos");
   for (const r of recursos) $("recurso").add(new Option(`${r.nombre} — ${r.categoria}`, r.id));
+  for (const r of recursos) $("filtro-recurso").add(new Option(`${r.nombre} — ${r.categoria}`, r.id));
+  $("filtro-recurso").addEventListener("change", () => listar().catch((e) => informar(e.message, true)));
   await Promise.all([cargarPersonas(), listar()]);
 }
 iniciar().catch((error) => informar(error.message, true));
