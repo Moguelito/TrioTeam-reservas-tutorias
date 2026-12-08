@@ -1,11 +1,11 @@
 # Comprobación de entrega
 
-- [ ] Un proyecto elegido e integrantes identificados.
-- [ ] Código Python, HTML, CSS y JavaScript completo.
-- [ ] SQL de base, exactamente tres tablas, restricciones y semillas de la variante.
+- [x] Un proyecto elegido e integrantes identificados.
+- [x] Código Python, HTML, CSS y JavaScript completo.
+- [x] SQL de base, exactamente tres tablas, restricciones y semillas de la variante.
 - [ ] Cuarto recurso, filtro del listado y al menos una prueba propia.
 - [ ] requirements.txt, .env.example y README probado por otra persona.
-- [ ] Flujo completo, errores y resumen verificados en el motor de entrega.
+- [x] Flujo completo, errores y resumen verificados en el motor de entrega.
 - [ ] Bitácora con implementación y revisión de cada integrante.
 - [ ] PowerPoint comprensible sin ver el video.
 - [ ] Video con aplicación ejecutándose y evidencia técnica individual.
