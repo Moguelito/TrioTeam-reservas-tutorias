@@ -1,3 +1,4 @@
+
 # Registro de pruebas
 
 Proyecto, motor y versión: MySQL 26.10.0 on macOS
@@ -16,26 +17,29 @@ Responsables: Christopher Miguel Ramirez, Yaniel Torres, Eliel Pacheco Gonzalez
 | P4 | POST /api/reservas para el tutor 1 el 2026-12-09 a las 08:00 con la persona 1; ese bloque ya estaba reservado por la persona 9 | 409 y una sola reserva en ese bloque | La API respondió 409 con el mensaje de conflicto. La tabla reservas conserva una sola fila para ese tutor y bloque | Pasó | p4-recurso-ocupado.png, P4-una-reserva.png | Christopher |
 | P5 | POST /api/reservas con la persona 9 y el tutor 2 el 2026-12-09 a las 08:00; esa persona ya tenía reserva con el tutor 1 a esa hora | 409 | La API respondió 409 con el mensaje de conflicto. La persona 9 conserva una sola reserva en ese bloque | Pasó | P5-persona-ocupada.png | Christopher |
 | P6 | POST /api/reservas con hora 09:30, con fecha pasada (2026-12-07) y con fecha fuera del límite (2027-01-08) | 400 y sin insertar | Las tres solicitudes respondieron 400 con un mensaje de error. La consulta de filas con motivo "Prueba P6" devuelve 0 | Pasó | P6-hora-fecha.png | Christopher |
-| P7 | | | | | | |
-| P8 | | | | | | |
-| P9 | | | | | | |
-| P10 | | | | | | |
-| P11 | | | | | | |
-| P12 | | | | | | |
-| P13 | | | | | | |
-| P14 | | | | | | |
-| Prueba propia | | | | | | |
+| P7 | POST /api/reservas con motivo vacío, con persona_id 9999 y con un cuerpo JSON incompleto | 400 o 404 según el caso | Motivo vacío: 400. Persona inexistente: 404. JSON inválido: 400. El conteo de reservas no cambió (de N a N) | Pasó | P7-datos-invalidos.png | Christopher |
+| P8 | Crear una reserva futura (tutor 3, 2026-12-10, 12:00), cancelarla con DELETE y consultar de nuevo. También se canceló una desde el botón de la página | 204; bloque libre; conteo reducido | La cancelación respondió 204. El bloque de las 12:00 pasó de Ocupado a Disponible y el conteo volvió a N. La página mostró el aviso de reserva cancelada | Pasó | P8-cancel.png, P8-created.png, P8-after.png, P8-created.png | Christopher |
+| P9 | Dos reservas el 2026-12-12 (tutores 1 y 2); cálculo a mano y consulta de /api/resumen; luego cancelar una y repetir | Conteos y porcentaje exactos | Con dos reservas: total 2, porcentaje 7.4 % de 27 bloques. Tras cancelar una: total 1, 3.7 %. El cálculo a mano coincide con la API | Pasó | P9-resumen-antes.png, P9-resumen-despues.png | Christopher |
+| P10 | Recorrer la página con Tab y Enter, y revisarla con zoom del 200 % y ancho de 360 px en Firefox | Controles utilizables y foco visible | El foco se ve en cada control y se pudo crear una reserva solo con el teclado. Con zoom del 200 % y a 360 px no hay texto cortado ni desplazamiento horizontal | Pasó | P10-teclado.png, P10-zoom-200.png, P10-360px.png | Christopher |
+| P11 | Dos solicitudes POST /api/reservas enviadas a la vez con curl, para el tutor 3 el 2026-12-10 a las 15:00, con las personas 1 y 2 | Una 201 y otra 409; una sola fila | Una solicitud respondió 201 y la otra 409. La tabla reservas tiene una sola fila para ese bloque | Pasó | P11-solicitudes-simultaneas.png | Christopher |
+| P12 | Rellenar el formulario de reserva, detener Flask con Ctrl+C y pulsar "Crear reserva" | Mensaje comprensible; datos del formulario conservados | La página mostró el aviso de que no hay conexión con Flask y los campos siguieron llenos. Al reiniciar Flask y repetir el envío, la reserva se creó una sola vez | Pasó | P12-sin-conexion.png | Christopher |
+| P13 | Crear una reserva con el motivo <b>prueba</b> para el 2026-12-15 y consultar la lista | Se ve literalmente; no se interpreta como HTML | La lista muestra el texto <b>P13 prueba</b> con las etiquetas visibles y sin negrita. La base de datos guarda el mismo texto | Pasó | p13-texto-literal.png, P13-motivo-bd.png | Christopher |
+| P14 | Enviar una reserva en conflicto (409) y justo después una reserva válida, sin reiniciar Flask | 201; sesión utilizable tras rollback | La primera respondió 409 y la segunda 201. La tabla solo tiene la reserva válida | Pasó | P14-recuperacion.png | Christopher |
+| Prueba propia | GET /api/disponibilidad con fecha fuera del límite de 30 días, con recurso_id=0 y sin recurso_id (test_disponibilidad_entradas_invalidas, escrita por el equipo en la T5) | Cada solicitud devuelve 400 | Las tres solicitudes devolvieron 400 y la prueba pasó (1 passed). La suite completa tiene 24 pruebas y todas pasan | Pasó | evidencias/prueba-propia.png | Yaniel (autor), Christopher (ejecución) |
 
 ## Defecto encontrado
 
-Cómo reproducirlo:
-Archivo o capa implicada:
-Corrección:
-Prueba repetida y resultado:
+Ninguno encontrado
 
 ## Instalación por otro integrante
 
-Quién la hizo:
-Base nueva utilizada:
+Quién la hizo: Eliel Pacheco Gonzalez (Windows, MariaDB con XAMPP). No participó en la configuración inicial hecha en macOS con MySQL por Christopher.
+
+Base nueva utilizada: fullstack_tutorias, creada desde cero con sql/tutorias.sql en su computadora. No había una base anterior que borrar.
+
 Pasos del README que debieron corregirse:
-Resultado del recorrido completo:
+- Git no estaba instalado ("git is not recognized"). Hay que instalar Git y abrir una terminal nueva antes de clonar.
+- El shell de XAMPP empieza en c:\xampp, así que `SOURCE sql/tutorias.sql` con ruta relativa falla. Hay que usar la ruta completa del archivo.
+- `SHOW TABLES;` se escribió fuera del prompt de MariaDB. Hay que entrar primero con `mysql -u root` y luego usar `USE fullstack_tutorias;`.
+
+Resultado del recorrido completo: instaló dependencias, creó las tres tablas, arrancó Flask en http://127.0.0.1:5000, registró una persona, creó la reserva #1, vio el conflicto y canceló. Evidencia: figuras 1 a 8 y 15 a 17 de su documento. Pendiente: repetirlo con el usuario limitado fullstack_app, porque usó root sin contraseña.
