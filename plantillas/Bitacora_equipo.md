@@ -37,7 +37,7 @@ Archivo y siguiente acción para retomar: grabar el video, completar el PowerPoi
 
 Nombre: Christopher Miguel Ramirez
 Código que implementé y decisión que tomé: Ajusté .env.example para el proyecto de tutorías (T3). Agregué el mensaje específico del filtro sin resultados y actualicé la explicación de la sección 3 (app.js e index.html). Agregué el cuarto tutor a tutorias.sql. Decisión: distinguir el caso de un tutor sin reservas del de un día sin reservas, para que la persona sepa qué hacer a continuación.
-Contribución que revisé y observación realizada: [completar con el pull request que revisaste y lo que comentaste]
+Contribución que revisé y observación realizada: Revisé y aprobé los pull requests #2 y #3 de Yaniel (T4 y T5). Corrí `pytest` en su rama antes de aprobar y los tests pasaron.
 Conexión que puedo explicar entre dos capas: La clase Reserva de models.py se conecta con la tabla reservas, y sus dos restricciones únicas (recurso e inicio, persona e inicio) hacen que MySQL rechace los duplicados aunque dos solicitudes lleguen a la vez. La página envía un POST a /api/reservas con fetch, Flask valida y SQLAlchemy hace el INSERT; un conflicto devuelve 409.
 Prueba que diseñé o ejecuté y resultado: Ejecuté las pruebas manuales P1 a P14 (incluida P11 con dos solicitudes simultáneas: una 201 y una 409, con una sola fila) y la prueba propia del equipo, test_disponibilidad_entradas_invalidas (1 passed, 24 en total). Propuse como revisión cruzada recurso_id=1.5 y la fecha 2026-02-30 contra la ruta de Yaniel; ambas devolvieron 400.
 
