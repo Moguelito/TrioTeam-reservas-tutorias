@@ -48,7 +48,7 @@ Conexión que puedo explicar entre dos capas:
 Prueba que diseñé o ejecuté y resultado:
 
 Nombre: Eliel Pacheco Gonzalez
-Código que implementé y decisión que tomé:
-Contribución que revisé y observación realizada:
-Conexión que puedo explicar entre dos capas:
-Prueba que diseñé o ejecuté y resultado:
+Código que implementé y decisión que tomé: Implementé el filtro por tutor de la sección 3 (T9) en codigo/templates/index.html y codigo/static/app.js, integrado en el PR #5 y revisado por Yaniel. El selector envía recurso_id a la API para listar solo las reservas del tutor elegido, con la opción “Todos” para ver el día completo. Decisión: filtrar en el servidor con el parámetro recurso_id en vez de ocultar filas en el navegador, para que la lista siempre refleje los datos guardados.
+Contribución que revisé y observación realizada: [Completar después de revisar el PR final de cierre: indicar el número de PR, qué revisé y cualquier observación.]
+Conexión que puedo explicar entre dos capas: Al elegir un tutor, JavaScript hace fetch a GET /api/reservas?fecha=…&recurso_id=…; Flask valida los parámetros y SQLAlchemy consulta la tabla reservas unida a personas y recursos. La respuesta JSON actualiza la lista sin recargar la página, mientras el resumen sigue contando todos los tutores.
+Prueba que diseñé o ejecuté y resultado: Probé el flujo completo de T6 a T9: crear una reserva, provocar un conflicto de horario (la interfaz lo avisa y curl devolvió 409), cancelar una reserva y filtrar la lista por tutor; todo funcionó. Además instalé el proyecto desde cero en Windows con MariaDB (XAMPP) siguiendo el README, como consta en documentacion/registro_pruebas.md.
