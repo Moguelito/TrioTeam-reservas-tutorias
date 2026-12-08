@@ -30,7 +30,7 @@ Archivo y siguiente acción para retomar: codigo/.env.example y la prueba de /ap
 Fecha: 2026-12-08
 Terminado y comprobación que pasó: Pruebas manuales P1 a P14 con evidencia (registro_pruebas.md), 24 pruebas automáticas aprobadas, mensaje específico del filtro sin resultados, cuarto tutor, requisitos, decisión de UX y README, todo en pull requests.
 Bloqueo y mensaje observado: Varios pull requests quedaron apuntando al repositorio del profesor en lugar del del equipo. Se cerró el PR del repositorio equivocado y se rehicieron con "compare across forks".
-Cambio acordado en la distribución: Eliel asumió T6 a T9 y el filtro por tutor. Christopher asumió T10 a T12, el cuarto tutor de T2 y el README, porque la parte de Yaniel y Eliel no se pudo completar a tiempo. Yaniel mantuvo T4 y T5 y revisó los pull requests.
+Cambio acordado en la distribución: Eliel asumió T6 a T9 y el filtro por tutor. Christopher asumió T10 a T12, el cuarto tutor y el README, para repartir el trabajo pendiente antes de la fecha de entrega. Yaniel mantuvo T4 y T5 y revisó los pull requests.
 Archivo y siguiente acción para retomar: grabar el video, completar el PowerPoint, subir la evidencia de Eliel y etiquetar v1.0-entrega.
 
 ## Evidencia individual
