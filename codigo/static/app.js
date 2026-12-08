@@ -77,7 +77,9 @@ async function listar() {
   $("reservas").replaceChildren();
   if (!reservas.length) {
     const li = document.createElement("li");
-    li.textContent = "No hay reservas para esta fecha.";
+    li.textContent = $("filtro-recurso").value
+      ? "Este tutor no tiene reservas para esta fecha. Elige \"Todos\" para ver las de los demás."
+      : "No hay reservas para esta fecha.";
     $("reservas").append(li);
   }
   for (const r of reservas) {
