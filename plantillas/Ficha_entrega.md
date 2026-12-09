@@ -7,7 +7,7 @@ Completen esta ficha en el repositorio del equipo antes de etiquetar la versión
 - Etiqueta: v1.0-entrega
 - Después del último commit, indiquen su SHA en el espacio de entrega del curso junto con la URL y la etiqueta.
 - Enlace al video con demo: PENDIENTE
-- Ruta o enlace al resumen.pptx: presentacion/resumen.pptx
+- Ruta o enlace al resumen.pptx: presentacion/resumen.pdf
 - Transcripción y subtítulos: presentacion/transcripcion.txt
 - Motor y versión probados: MySQL 26.10.0 en macOS, con Python 3.14.3 (detalles en documentacion/registro_pruebas.md)
 - Resultado de instalación desde una copia nueva: Eliel instaló el proyecto en Windows con MariaDB (XAMPP) siguiendo el README; sus pasos y los problemas encontrados están en documentacion/registro_pruebas.md, sección "Instalación por otro integrante".
@@ -15,5 +15,5 @@ Completen esta ficha en el repositorio del equipo antes de etiquetar la versión
 | Integrante | Pull request técnico | Revisión a otra persona | Evidencia en bitácora |
 |---|---|---|---|
 | Christopher Miguel Ramirez | #1 (configuración), #6 (mensajes del filtro), #9 (cuarto tutor) | Aprobé #2 y #3 de Yaniel; corrí pytest en su rama | Bitácora, bloque de Christopher |
-| Yaniel Torres | #2, #3 | Revisó y aprobó el PR #5 de Eliel | Bitácora, bloque de Yaniel (PENDIENTE) |
+| Yaniel Torres | #2, #3 | Revisó y aprobó el PR #5 de Eliel | Bitácora, bloque de Yaniel  |
 | Eliel Pacheco Gonzalez | #5 (filtro por tutor) | Revisó y aprobó el PR #15 de Christopher | Bitácora, bloque de Eliel |
