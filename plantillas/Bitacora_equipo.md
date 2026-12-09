@@ -11,9 +11,9 @@ Acuerdos de comunicación y revisión: Grupo de WhatsApp y Discord. Christopher 
 | T3 Configuración y conexión | Christopher R. | Yaniel T. | 3 | codigo/.env.example (PROYECTO=tutorias, DB_NAME=fullstack_tutorias), PR #1 integrado, la aplicación arranca y las pruebas pasan | Terminado |
 | T4 Captura de personas | Yaniel T. | Christopher R. | 3 | PR #2 integrado, pruebas de personas y de JSON malformado en documentacion/pruebas.md | Terminado |
 | T5 Disponibilidad | Yaniel T. | Christopher R. | 3 | PR #3 integrado, prueba propia test_disponibilidad_entradas_invalidas en codigo/tests/test_app.py | Terminado |
-| T6 Crear reservas | Eliel P. | Yaniel T. | 3 | Evidencia de conflictos en el documento de Eliel, pendiente de subir al repositorio | Terminado |
-| T7 Formulario y accesibilidad | Eliel P. | Yaniel T. | 3 | Pruebas de teclado y zoom en el documento de Eliel, pendiente de subir al repositorio | Terminado |
-| T8 Integración AJAX | Eliel P. | Yaniel T. | 3 | codigo/static/app.js, documento de Eliel pendiente de subir | Terminado |
+| T6 Crear reservas | Eliel P. | Yaniel T. | 3 | Evidencia de conflictos en el documento de Eliel, documentacion/evidencia_eliel_t6-t9.docx. | Terminado |
+| T7 Formulario y accesibilidad | Eliel P. | Yaniel T. | 3 | Pruebas de teclado y zoom en el documento de Eliel, documentacion/evidencia_eliel_t6-t9.docx. | Terminado |
+| T8 Integración AJAX | Eliel P. | Yaniel T. | 3 | codigo/static/app.js, documentacion/evidencia_eliel_t6-t9.docx. | Terminado |
 | T9 Listado y cancelación | Eliel P. | Yaniel T. | 3 | PR #5 integrado (filtro por tutor en index.html y app.js); mensajes del filtro en PR #6 integrado | Terminado |
 | T10 Resumen y pruebas | Christopher R. | Yaniel T. | 3 | documentacion/registro_pruebas.md con P1 a P14 y evidencias (PR abierto) | Terminado |
 | T11 Instalación y PowerPoint | Yaniel T. | Christopher R. | 3 | documentacion/README.md (PR abierto). PowerPoint en preparación | Terminado |
