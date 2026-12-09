@@ -6,7 +6,7 @@ Completen esta ficha en el repositorio del equipo antes de etiquetar la versión
 - URL del repositorio GitHub: https://github.com/Moguelito/TrioTeam-reservas-tutorias
 - Etiqueta: v1.0-entrega
 - Después del último commit, indiquen su SHA en el espacio de entrega del curso junto con la URL y la etiqueta.
-- Enlace al video con demo: PENDIENTE
+- Enlace al video con demo: (https://youtu.be/EwJDBPVyYnQ)
 - Ruta o enlace al resumen.pptx: presentacion/resumen.pdf
 - Transcripción y subtítulos: presentacion/transcripcion.txt
 - Motor y versión probados: MySQL 26.10.0 en macOS, con Python 3.14.3 (detalles en documentacion/registro_pruebas.md)
