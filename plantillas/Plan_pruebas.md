@@ -4,6 +4,7 @@ Proyecto, motor y versión:
 Python y dependencias:
 Fecha, navegador y tamaño de pantalla:
 Responsables:
+Plantilla sin completar. El registro completado está en documentacion/registro_pruebas.md.
 
 | ID | Datos o acciones | Esperado | Observado | Pasó o pendiente | Evidencia | Responsable |
 |---|---|---|---|---|---|---|
