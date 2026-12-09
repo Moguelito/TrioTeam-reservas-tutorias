@@ -1,0 +1,133 @@
+TRANSCRIPCIÓN DEL VIDEO — TrioTeam, reservas de tutorías
+Video: https://youtu.be/EwJDBPVyYnQ
+
+[00:02] Hola, somos Christopher Ramirez de COMP 2053.
+[00:10] Nuestro proyecto es una aplicación web de reservas de tutorías.
+[00:15] La usa una persona operadora que reserva una hora con un tutor para un estudiante.
+[00:23] Resuelve un problema concreto que un tutor o una persona quede con dos reservas a la misma hora.
+[00:31] Los bloques duran una hora de 8 a 17 horas de Puerto Rico y se pueden reservar desde hoy hasta 30 días adelante.
+[00:43] Quedan fuera el inicio de sesión los pagos y los datos reales.
+[00:49] Todo lo que van a ver es ficticio. Es un prototipo local.
+[00:57] La aplicación tiene cuatro piezas. HTML y CSS forman los formularios y adaptan a la pantalla.
+[01:12] JavaScript responde a la persona y envía solicitudes con fetch.
+[01:18] Flask, en el servidor local, valida los datos y devuelve JSON con un código de estado.
+[01:28] SQLAlchemy conecta las clases persona, recurso y reserva con las tablas y MySQL guarda los datos y bloquea duplicados con restricciones.
+[01:41] Eliel Pacheco.
+[01:45] Ok, esto es lo que pasa cuando se reserva la persona y en el formulario y ya va a escribirme un post.
+[01:55] Hay pie reserva con JSON. Flask va de tipo de dado a la fecha y la obra si todo está bien.
+[02:01] SQLAlchemy abre una transacción y hace un install.
+[02:04] Si algo falla devuelve 400, 404 o 409 y no vuelve a nada.
+[02:09] Si sale bien va a responderme con 201 y la página actualiza la lista y resumen el resumen sin recalcar las piezas.
+[02:22] Aquí como podemos ver, la página me va a marcar las 10 como ocupado para darle libera.
+[02:32] Esa es la primera protección, pero ocurre en la pantalla.
+[02:36] Ahora voy a comprobar que el servidor también rechaza el conflicto aunque se salte la interfaz.
+[02:42] Mantido, ya lo tengo escrito, esto sería el comando para el curl.
+[02:54] Voy a enviar la misma solicitud para explicar lo que están viendo aquí.
+[03:02] Voy a enviar la misma solicitud directamente al servidor con curl para otra persona.
+[03:07] El mismo tutor y la misma obra, el servidor respondió 409.
+[03:11] Es lo que va a responder el disculpe.
+[03:13] El conflicto va a hacer que la persona o el recurso ya tiene una reserva de esa obra.
+[03:18] No se guarda nada y ninguna red no se va a disculpar duplicario.
+[03:22] Aquí tenemos el ejemplo, un doentel y aquí podemos ver el conflicto de la persona o el recurso ya tiene una reserva de esa obra.
+[03:33] Yaniel Torres
+[03:40] Tramo 3
+[03:44] Tenemos exactamente 3 tablas.
+[03:46] Personas tiene ID, nombre y correo.
+[03:49] El correo es Unique y la aplicación lo limpia y lo pasa a minúscula antes de guardarlo.
+[03:55] Recursos son los tutores.
+[03:57] ID, nombre y categoría.
+[04:00] Reservas tiene ID, personas ID.
+[04:03] Recursos ID.
+[04:05] Inicio y motivo.
+[04:07] Con dos claves foraneas.
+[04:10] Hacia personas y hacia recursos.
+[04:13] Para evitar duplicados tiene dos restricciones únicas.
+[04:18] Una sobre recursos e inicio y otra sobre persona e inicio.
+[04:24] Así un tutor no puede tener dos reservas a la misma hora.
+[04:29] Y una persona tampoco.
+[04:31] Aunque dos solicitudes chequen al mismo tiempo, la base de datos deja pasar solo una.
+[04:39] Ok, vamos a empezar con creando, registrando una persona ficticia.
+[04:49] Vamos a empezar con Ana.
+[04:52] Prueba.
+[04:58] Ana arroba ejemplo, hago ejemplo.
+[05:05] Ok, ok.
+[05:21] La persona queda guardada y aparece en el selector.
+[05:26] Ahora para crear Luis.
+[05:45] Luis, prueba.
+[05:50] Arroba, ejemplo, dot org.
+[06:01] Y ahora con dos personas podemos probar los conflictos.
+[06:12] Meta Luis y Ana.
+[06:20] Cada hora se marca disponible u ocupado según la tabla reservas.
+[06:27] Practicar consultas es que va.
+[06:30] Este es el post con su estado 201 y la reserva creada.
+[06:36] Ok, aquí tuve que tener un video separado ya que pues por alguna razón mi grabación no cambió
+[06:49] cuando me cambié para el command prompt para enseñar el efecto del control.
+[06:54] O sea la explicación sigue igual.
+[06:56] Pero aquí te voy a dar el ejemplo.
+[06:58] Si yo tengo escrito la primera donde me da el conflicto de que la persona ya...
+[07:03] O el recurso ya tiene una reserva.
+[07:05] Si tiro...
+[07:07] Sí, sí, disculpe.
+[07:09] Ese es el error.
+[07:11] Aquí como lo puedes ver.
+[07:13] No puedes forzar a guardar la reserva cuando ya hay una hecha.
+[07:19] Ahora sí, para continuar.
+[07:26] Ok, el resumen del día cuenta a los cuatro tutores.
+[07:33] Son los 36 blocks que es posible.
+[07:35] Esta reserva es el 2.8% como se puede ver aquí.
+[07:41] ¿Verdad?
+[07:43] Si cambio para otro.
+[07:50] Si cambio para otros tutores que no tienen reserva, el mensaje lo dice específicamente
+[07:55] y me va a indicar elegir todo para ver los demás.
+[07:59] O sea, ahora sí lo cambio.
+[08:02] A la reserva ya se sabe que tiene solamente una reserva.
+[08:10] Pero el resumen sigue contando a todos los tutores.
+[08:16] O sea, si lo cambio a todos...
+[08:20] Ay, disculpe.
+[08:26] Yo hice la creación de reservas como conflicto, la integración con AJAX, el listado y la cancelación
+[08:36] y el filtro por el tutor.
+[08:38] Puedo explicar como el app de JavaScript construye los parámetros de la lista sin cambiarlos del resumen.
+[08:45] Al elegir un tutor, se agrega el recurso ID a la solicitud de la lista.
+[08:51] Pero la solicitud del resumen solo lleva la fecha.
+[08:54] Por eso el resumen siempre muestra el día completo.
+[08:58] ¿Verdad?
+[09:02] Me aprendizaje.
+[09:04] Hay que probar el servidor directamente y no solo la pantalla.
+[09:08] Y un error de JavaScript puede venir del chivo viejo en el navegador y no exactamente del código.
+[09:16] Pero para completar todo, eso fue mi versión del pacheco.
+[09:23] Y el vídeo aquí claramente está explicando todo lo que me ha pasado y todo lo que yo obregué en el sistema.
+[09:32] La cancelación responde 204 sin cuerpo.
+[09:39] La hora vuelve a disponible y el resumen baja a 0.
+[09:44] Ejecutamos python -m pytest y pasan 24 pruebas automáticas que usan una base aislada en memoria.
+[09:59] Una es nuestra con prueba que la disponibilidad responde 400 con una fecha fuera del límite de 30 días
+[10:09] con recurso_id 0 y sin recurso_id.
+[10:14] Además hicimos 14 pruebas manuales de p1 a p14 en MySQL 26.10.0 con evidencia en documentacion/evidencias.
+[10:30] Una de ellas manda dos solicitudes al mismo tiempo para la misma hora y obtiene un 201 y un 409 con una sola fila en la base.
+[10:45] En accesibilidad a cada campo tiene su etiqueta visible y ayudas juntos a los campos.
+[10:53] Por ejemplo, si la persona ya aparece en la lista del paso dos, continúa allí.
+[10:59] O este ejemplo del correo de estudiante3@example.org.
+[11:08] También vamos a probar la página solo con el teclado con tab y enter.
+[11:15] Y el foco se ve en cada control. Inter, tab.
+[11:26] Excelente. Luego vamos a probar con el zoom a 200%
+[11:39] Y vamos a regular y luego los píxeles a 360 de texto cortado ni nada mal horizontal.
+[12:02] Nuestra decisión de UX fue un mensaje específico cuando el filtro por tutor no tiene reservas.
+[12:11] Porque con un mensaje general no se entendía si el día estaba vacío o solo ese tutor.
+[12:21] La limitación es que ese mensaje no tiene prueba automática, solo con probación manual.
+[12:27] Aquí está. Este tutor no tiene reservas para esta fecha.
+[12:34] Ok, yo hice los requisitos y el boceta.
+[12:41] Aquí está. Y los requisitos.
+[12:46] La configuración del environment, por ejemplo, el cuatro tutor.
+[12:53] Que se creó Robin Vega, tutor de física.
+[12:59] También que hice aquí el antes y el después.
+[13:18] Aquí están sus pruebas. Aquí está el SQL, que se enseña aquí en la página.
+[13:28] Robin Vega, también la capacidad de 36.
+[13:42] Yo hice el modelo y el SQL, la captura de personas y la disponibilidad.
+[13:50] Se conecta así, la ayuda de disponibilidad, consulta la tabla reservas, calcula las nuevas horas del día
+[14:00] y le vuelve disponible u ocupado y JavaScript pinta esas horas en la página.
+[14:06] Mi prueba es test_disponibilidad_entradas_invalidas.
+[14:12] Que compraba que una fecha fuera de límite o un recurso impalido devuelven 400.
+[14:23] Partimos del código de referencia y las guías del curso.
+[14:28] Para el JavaScript, las etiquetas de formularios y el flujo de GitHub usamos la documentación de Flask.
+[14:34] Las patas de W3C, Y y GitHub Flow.
+[14:38] Todo el trabajo está en nuestro repo, con ramas, pull requests y revisiones de cada entregante.
+[14:49] Es un prototipo local, sin sesiones y con datos ficticios.
