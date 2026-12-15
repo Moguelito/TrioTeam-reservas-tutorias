@@ -16,8 +16,8 @@ Acuerdos de comunicación y revisión: Grupo de WhatsApp y Discord. Christopher 
 | T8 Integración AJAX | Eliel P. | Yaniel T. | 3 | codigo/static/app.js, documentacion/evidencia_eliel_t6-t9.docx. | Terminado |
 | T9 Listado y cancelación | Eliel P. | Yaniel T. | 3 | PR #5 integrado (filtro por tutor en index.html y app.js); mensajes del filtro en PR #6 integrado | Terminado |
 | T10 Resumen y pruebas | Christopher R. | Yaniel T. | 3 | documentacion/registro_pruebas.md con P1 a P14 y evidencias (PR abierto) | Terminado |
-| T11 Instalación y PowerPoint | Yaniel T. | Eliel P. | 3 | documentacion/README.md (PR abierto). PowerPoint en preparación | Terminado |
-| T12 Guion y edición de video | Christopher R. | Yaniel T. | 3 | Guion escrito. Video pendiente de grabar | Terminado |
+| T11 Instalación y PowerPoint | Yaniel T. | Eliel P. | 3 | documentacion/README.md (PR abierto). resumen.pdf o ficha_entrega.md | Terminado |
+| T12 Guion y edición de video | Christopher R. | Yaniel T. | 3 | Guion escrito. [Video]([htt(https://youtu.be/EwJDBPVyYnQ)) | Terminado |
 
 ## Cierre de cada encuentro
 
