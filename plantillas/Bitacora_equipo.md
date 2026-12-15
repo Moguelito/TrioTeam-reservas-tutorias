@@ -6,18 +6,18 @@ Acuerdos de comunicación y revisión: Grupo de WhatsApp y Discord. Christopher 
 
 | Tarea | Responsable | Revisor | Esfuerzo previsto | Evidencia o archivo | Estado |
 |---|---|---|---|---|---|
-| T1 Requisitos y boceto | Christopher R. | Yaniel T. | 3 | documentacion/boceto.jpg (integrado) y documentacion/requisitos.md (PR abierto) | Terminado |
-| T2 Modelo y SQL | Yaniel T. | Christopher R. | 3 | codigo/sql/tutorias.sql con tres tablas y semillas. El cuarto tutor lo agregó Christopher en un PR abierto | Terminado |
+| T1 Requisitos y boceto | Christopher R. | Yaniel T. | 3 | documentacion/boceto.jpg (integrado) y documentacion/requisitos.md (PR #10 integrado) | Terminado |
+| T2 Modelo y SQL | Yaniel T. | Christopher R. | 3 | codigo/sql/tutorias.sql con tres tablas y semillas. El cuarto tutor lo agregó Christopher en el PR #9 (integrado) | Terminado |
 | T3 Configuración y conexión | Christopher R. | Yaniel T. | 3 | codigo/.env.example (PROYECTO=tutorias, DB_NAME=fullstack_tutorias), PR #1 integrado, la aplicación arranca y las pruebas pasan | Terminado |
 | T4 Captura de personas | Yaniel T. | Christopher R. | 3 | PR #2 integrado, pruebas de personas y de JSON malformado en documentacion/pruebas.md | Terminado |
 | T5 Disponibilidad | Yaniel T. | Christopher R. | 3 | PR #3 integrado, prueba propia test_disponibilidad_entradas_invalidas en codigo/tests/test_app.py | Terminado |
-| T6 Crear reservas | Eliel P. | Yaniel T. | 3 | Evidencia de conflictos en el documento de Eliel, documentacion/evidencia_eliel_t6-t9.docx. | Terminado |
-| T7 Formulario y accesibilidad | Eliel P. | Yaniel T. | 3 | Pruebas de teclado y zoom en el documento de Eliel, documentacion/evidencia_eliel_t6-t9.docx. | Terminado |
-| T8 Integración AJAX | Eliel P. | Yaniel T. | 3 | codigo/static/app.js, documentacion/evidencia_eliel_t6-t9.docx. | Terminado |
+| T6 Crear reservas | Eliel P. | Yaniel T. | 3 | Evidencia de conflictos en documentacion/evidencia_eliel_t6-t9.docx | Terminado |
+| T7 Formulario y accesibilidad | Eliel P. | Yaniel T. | 3 | Pruebas de teclado y zoom en documentacion/evidencia_eliel_t6-t9.docx | Terminado |
+| T8 Integración AJAX | Eliel P. | Yaniel T. | 3 | codigo/static/app.js, documentacion/evidencia_eliel_t6-t9.docx | Terminado |
 | T9 Listado y cancelación | Eliel P. | Yaniel T. | 3 | PR #5 integrado (filtro por tutor en index.html y app.js); mensajes del filtro en PR #6 integrado | Terminado |
-| T10 Resumen y pruebas | Christopher R. | Yaniel T. | 3 | documentacion/registro_pruebas.md con P1 a P14 y evidencias (PR abierto) | Terminado |
-| T11 Instalación y PowerPoint | Yaniel T. | Eliel P. | 3 | documentacion/README.md (PR abierto). resumen.pdf o ficha_entrega.md | Terminado |
-| T12 Guion y edición de video | Christopher R. | Yaniel T. | 3 | Guion escrito. [Video]([htt(https://youtu.be/EwJDBPVyYnQ)) | Terminado |
+| T10 Resumen y pruebas | Christopher R. | Yaniel T. | 3 | documentacion/registro_pruebas.md con P1 a P14 y evidencias (PR #7 y #15 integrados; #15 aprobado por Eliel) | Terminado |
+| T11 Instalación y PowerPoint | Yaniel T. | Eliel P. | 3 | documentacion/README.md (PR #11 integrado) y presentacion/resumen.pdf | Terminado |
+| T12 Guion y edición de video | Christopher R. | Yaniel T. | 3 | Guion escrito; video en YouTube (https://youtu.be/EwJDBPVyYnQ) y presentacion/transcripcion.txt | Terminado |
 
 ## Cierre de cada encuentro
 
