@@ -14,6 +14,6 @@ Completen esta ficha en el repositorio del equipo antes de etiquetar la versión
 
 | Integrante | Pull request técnico | Revisión a otra persona | Evidencia en bitácora |
 |---|---|---|---|
-| Christopher Miguel Ramirez | #1 (configuración), #6 (mensajes del filtro), #9 (cuarto tutor) | Aprobé #2 y #3 de Yaniel; corrí pytest en su rama | Bitácora, bloque de Christopher |
-| Yaniel Torres | #2, #3 | Revisó y aprobó el PR #5 de Eliel | Bitácora, bloque de Yaniel  |
-| Eliel Pacheco Gonzalez | #5 (filtro por tutor) | Revisó y aprobó el PR #15 de Christopher | Bitácora, bloque de Eliel |
+| Christopher Miguel Ramirez | #1 (T3, configuración), #6 (mensajes del filtro), #9 (cuarto tutor), #10 (T1, requisitos), #7 y #15 (T10, registro de pruebas) | Revisó y aprobó #2 (T4) y #3 (T5) de Yaniel; corrió pytest en su rama | Bitácora: T1, T3, T10 y T12, bloque de Christopher |
+| Yaniel Torres | #2 (T4, personas), #3 (T5, disponibilidad), #11 (T11, README) | Revisó y aprobó el PR #5 (T9, filtro por tutor) de Eliel | Bitácora: T2, T4, T5 y T11, bloque de Yaniel |
+| Eliel Pacheco Gonzalez | #5 (T9, filtro por tutor) | Revisó y aprobó los PR #15 (T10, registro de pruebas) y #16 (ficha de entrega) de Christopher | Bitácora: T6, T7, T8 y T9, bloque de Eliel |
